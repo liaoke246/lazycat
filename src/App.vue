@@ -1,10 +1,33 @@
 <template>
   <div id="nav">
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
+  
+    <router-link to="register">register</router-link>
+    <router-link to="login"> | login</router-link>
+   
   </div>
-  <router-view/>
+  <router-view></router-view>
 </template>
+
+<script>
+export default {
+  
+ async mounted() {
+   await this.letRegister();
+ },
+
+  methods: {
+    async letRegister() {
+
+
+
+
+
+    }
+  },
+}
+
+
+</script>
 
 <style lang="scss">
 #app {
@@ -23,7 +46,7 @@
     color: #2c3e50;
 
     &.router-link-exact-active {
-      color: #42b983;
+      color: #0f472e;
     }
   }
 }
